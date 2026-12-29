@@ -38,6 +38,28 @@ The interactive dashboard includes:
 
 Interactive slicers allow users to filter data by location, experience, and company.
 
+## 📂 Project Structure
+
+```text
+JobPulse-India/
+│
+├── 01_database_setup.sql
+├── 01_dataset_inspection.py
+├── 02_data_analyst_exploration.py
+├── 02_job_market_analysis.sql
+├── 03_analyst_skill_analysis.py
+├── 03_data_analyst_insights.sql
+├── 04_data_analyst_salary_analysis.py
+├── 04_mysql_connection.py
+├── 05_import_to_mysql.py
+├── 05_salary_data_validation.py
+├── 06_clean_salary_analysis.py
+├── 07_experience_analysis.py
+├── 08_entry_level_analysis.py
+├── 09_prepare_sql_dataset.py
+├── JobPulse_India_Dashboard.pdf
+└── README.md
+```
 ## ⚙️ Project Workflow
 1. Dataset inspection
 2. Data cleaning using Python
