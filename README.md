@@ -34,6 +34,8 @@ The interactive dashboard includes:
 - Top Skills Required for Data Analyst Jobs
 - Average Data Analyst Salary Range
 
+[View JobPulse India Power BI Dashboard](JobPulse_India_Dashboard.pdf)
+
 Interactive slicers allow users to filter data by location, experience, and company.
 
 ## ⚙️ Project Workflow
